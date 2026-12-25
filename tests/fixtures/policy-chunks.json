@@ -418,6 +418,7 @@
       "datasync:DescribeTask",
       "datasync:ListTagsForResource",
       "datasync:ListTasks",
+      "ecr:DescribeImages",
       "ecr:DescribeRepositories",
       "ecr:GetLifecyclePolicy",
       "ecr:GetRegistryScanningConfiguration",
