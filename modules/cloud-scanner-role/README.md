@@ -69,7 +69,7 @@ It creates ClusterRole `neuralsec-scanner-rbac-view` and a ClusterRoleBinding to
 | `apps` | `deployments`, `statefulsets`, `daemonsets` |
 | `batch` | `cronjobs` |
 | core | `pods`, `services`, `serviceaccounts` |
-| `networking.k8s.io` | `ingresses` |
+| `networking.k8s.io` | `ingresses`, `networkpolicies` |
 | `rbac.authorization.k8s.io` | `roles`, `clusterroles`, `rolebindings`, `clusterrolebindings` |
 
 No Secrets, no ConfigMaps, no `get` or `watch`, no wildcards.

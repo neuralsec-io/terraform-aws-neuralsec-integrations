@@ -617,7 +617,7 @@ run "rbac_manifest_is_list_only_on_the_scanned_resources" {
         "resources: [\"deployments\", \"statefulsets\", \"daemonsets\"]",
         "resources: [\"cronjobs\"]",
         "resources: [\"pods\", \"services\", \"serviceaccounts\"]",
-        "resources: [\"ingresses\"]",
+        "resources: [\"ingresses\", \"networkpolicies\"]",
         "resources: [\"roles\", \"clusterroles\", \"rolebindings\", \"clusterrolebindings\"]",
       ] : strcontains(file(output.eks_rbac_manifest_path), word)
     ])
